@@ -1,0 +1,21 @@
+digraph Tree {
+node [shape=box, style="filled, rounded", color="black", fontname="helvetica"] ;
+edge [fontname="helvetica"] ;
+0 [label=<NQF_level &le; 6.5<br/>gini = 0.366<br/>samples = 170<br/>value = [129, 41]<br/>class = y<SUB>0</SUB>>, fillcolor="#eda978"] ;
+1 [label=<gini = 0.0<br/>samples = 99<br/>value = [99, 0]<br/>class = y<SUB>0</SUB>>, fillcolor="#e58139"] ;
+0 -> 1 [labeldistance=2.5, labelangle=45, headlabel="True"] ;
+2 [label=<age &le; 50.0<br/>gini = 0.488<br/>samples = 71<br/>value = [30, 41]<br/>class = y<SUB>1</SUB>>, fillcolor="#cae5f8"] ;
+0 -> 2 [labeldistance=2.5, labelangle=-45, headlabel="False"] ;
+3 [label=<age &le; 24.5<br/>gini = 0.392<br/>samples = 56<br/>value = [15, 41]<br/>class = y<SUB>1</SUB>>, fillcolor="#81c1ef"] ;
+2 -> 3 ;
+4 [label=<gini = 0.0<br/>samples = 12<br/>value = [12, 0]<br/>class = y<SUB>0</SUB>>, fillcolor="#e58139"] ;
+3 -> 4 ;
+5 [label=<experience_level &le; 2.0<br/>gini = 0.127<br/>samples = 44<br/>value = [3, 41]<br/>class = y<SUB>1</SUB>>, fillcolor="#47a4e7"] ;
+3 -> 5 ;
+6 [label=<gini = 0.0<br/>samples = 3<br/>value = [3, 0]<br/>class = y<SUB>0</SUB>>, fillcolor="#e58139"] ;
+5 -> 6 ;
+7 [label=<gini = 0.0<br/>samples = 41<br/>value = [0, 41]<br/>class = y<SUB>1</SUB>>, fillcolor="#399de5"] ;
+5 -> 7 ;
+8 [label=<gini = 0.0<br/>samples = 15<br/>value = [15, 0]<br/>class = y<SUB>0</SUB>>, fillcolor="#e58139"] ;
+2 -> 8 ;
+}

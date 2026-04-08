@@ -1,0 +1,255 @@
+4. Section A
+4.1. Question 1
+Question 1
+ 
+
+35 Marks
+
+ 
+
+ 
+
+
+Study the scenario and complete the questions that follow:
+
+ 
+
+Bot Detection
+
+You are a data scientist working for a social media analytics firm that partners with Twitter to detect bots. Your task is to build a machine learning model to predict whether a Twitter user is a bot based on their activity and profile characteristics.
+
+You are provided with a dataset containing various user and tweet attributes. The dataset includes the following columns:
+
+User ID: Unique identifier for each user in the dataset.
+Username: The username associated with the user.
+Tweet: The text content of the tweet.
+Retweet Count: The number of times the tweet has been retweeted.
+Mention Count: The number of mentions in the tweet.
+Follower Count: The number of followers the user has.
+Verified: A boolean value indicating whether the user is verified or not.
+Bot Label: A label indicating whether the user is a bot (1) or not (0).
+Location: The location associated with the user.
+Created At: The date and time when the tweet was created.
+Hashtags: A list of hashtags included in the tweet.
+Objective:
+
+Your objective is to use this dataset to create a model that predicts whether a Twitter user is a bot (Bot Label = 1) or not (Bot Label = 0).
+
+ 
+
+The dataset is named “twitter_bots.csv” and can be downloaded from the “Project dataset” folder on myLMS
+
+ 
+
+ 
+
+ 
+
+1.1.         Provide a brief description of how you would tackle the task in the scenario above. Include the machine learning algorithm you will utilize with justification, as well as how you would implement and evaluate the performance of the algorithm.
+
+(10 Marks)
+
+1.2.         Implement the machine learning algorithm chosen in question 1.1. on the dataset to determine whether a Twitter user is a bot or not. Your implementation should include the following:
+
+·       Data cleaning
+
+(6 Marks)
+
+·       Feature selection and standardization
+
+(6 Marks)
+
+·       Splitting data into test and train sets
+
+(2 Marks)
+
+·       Fitting the model
+
+(5 Marks)
+
+·       Evaluating the model. Include plots depicting the model performance. 
+
+(6 Marks)
+
+ 
+
+ 
+
+End of Question 1
+
+4. Section A
+4.2. Question 2
+Question 2
+ 
+
+35 Marks
+
+ 
+
+ 
+
+Study the scenario and complete the question(s) that follow:
+
+DSS: Automating HR employee selection
+
+Prek Hi Tech is an IT company in Sandton that design top notch software. The company would like to up its competitiveness in the market by selecting quality workforce. Over the years, the company has noticed that not all implied hired perform at the highest standard. Hence, the company has profiled all its employees for the past five years with a quality score capturing the following attributes: age, NQF level, previous experience prior to employment including their appreciation of their work quality.
+
+ 
+
+Prek Hi Tech uses an online recruitment process to stock potential employees’ details. Based on the profiling information stocked (“Prek_HR_data.csv”), the company would like to design an automatic selection criterion that pre-select the potential quality workers which will could through an actual interview process. As a machine learning guru in the company you have been tasked to design the algorithm.
+
+ 
+
+ 
+
+2.1.      From the data in Prek HR data (“Prek_HR_data.csv”), using Python generate a dataset that has as attributes: the NQF level, age and experience level of each profile employee against quality score as target. Split your dataset into a training set and validation set (15 % test data, 85% training data) and submit your python code for the effect.
+
+(6 marks)
+
+2.2.     . Design a decision tree classifier from the training data and compute the classification accuracy of both the training set and test set. Plot the decision tree (tree rules). You may use “graphviz” Python library to plot the decision tree rules.
+
+(19 marks)
+
+ 
+
+2.3.     Evaluate if the following candidate profiles will perform well or not at Prek Hi Tech based on the train model.
+
+ 
+
+Age
+
+NQF
+
+Experience Level (num years)
+
+Quality score
+
+23
+
+7
+
+1
+
+?
+
+30
+
+9
+
+3
+
+?
+
+60
+
+8
+
+3
+
+?
+
+45
+
+10
+
+8
+
+?
+
+36
+
+6
+
+10
+
+?
+
+ 
+
+(5 marks)
+
+ 
+
+2.4.     Based on the result in 3 and the decision tree, Determine the profile of an eligible candidate for Prek Hi Tech.
+
+(5 marks)
+
+ 
+
+All graphs must have titles, x-axis and y-axis labels as well as grids. Print your python code below each graph and results in your project documentation.
+
+ 
+
+ 
+
+End of Question 2
+
+4. Section A
+4.3. Question 3
+Question 3
+ 
+
+30 Marks
+
+ 
+
+ 
+
+Study the scenario and complete the questions that follow:
+
+ 
+
+Clustering customers based on shopping behaviour
+
+You are tasked with analyzing customer shopping behaviour to segment them into three distinct groups based on their shopping patterns.
+
+Data Points:
+
+The data below represents 8 customers, where each pair of numbers corresponds to:
+
+Number of Items Purchased
+Number of Store Visits
+Customer 1 (C1): (2 items, 10 visits)
+Customer 2 (C2): (2 items, 5 visits)
+Customer 3 (C3): (8 items, 4 visits)
+Customer 4 (C4): (5 items, 8 visits)
+Customer 5 (C5): (7 items, 5 visits)
+Customer 6 (C6): (6 items, 4 visits)
+Customer 7 (C7): (1 item, 2 visits)
+Customer 8 (C8): (4 items, 9 visits)
+Initial Cluster Centers:
+
+To start, use the following initial cluster centers based on specific customers:
+
+Cluster 1 Center: Customer 1 (C1) → (2 items, 10 visits)
+Cluster 2 Center: Customer 4 (C4) → (5 items, 8 visits)
+Cluster 3 Center: Customer 7 (C7) → (1 item, 2 visits)
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ In Python, run the K-Means algorithm from scratch for 3 rounds (epochs) on the data points in the scenario above. In each round, you will:
+
+Assign each point to a cluster using the Euclidean distance formula.
+Calculate the new centroids of each cluster based on the points assigned.
+Create a chart showing all 8 points, indicating which points belong to each cluster. Mark the centroids with a special symbol and use different colors for each cluster. Add labels and a legend for clarity. Thus in total you will have three charts, one for each round.
+Important Notes:
+
+No built-in clustering functions (like those from scikit-learn) are allowed. You must use basic Python constructs (mathematical operations, loops, etc) to manually calculate distances, assign clusters, and update centroids.
+You may use libraries like numpy for array operations and matplotlib for visualizing the clusters and centroids.
+ 
+
+ 
+
+End of Question 3
+
+(Dataset is provided as well)
+ 
+ 
+ 
